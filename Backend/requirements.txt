@@ -1,0 +1,7 @@
+Django>=5.2.0,<5.3
+djangorestframework>=3.16.0
+django-cors-headers>=4.7.0
+psycopg[binary]>=3.2.9
+python-dotenv>=1.1.1
+requests>=2.32.4
+djangorestframework-simplejwt>=5.5.1

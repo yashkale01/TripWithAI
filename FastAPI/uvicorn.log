@@ -1,0 +1,7 @@
+INFO:     127.0.0.1:53081 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53100 - "POST /ai/food HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53244 - "POST /ai/itinerary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53248 - "POST /ai/hotels HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53250 - "POST /ai/food HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53252 - "POST /ai/tips HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55069 - "POST /ai/itinerary HTTP/1.1" 500 Internal Server Error

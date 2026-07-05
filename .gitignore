@@ -1,0 +1,6 @@
+/Backend/venv/
+/FastAPI/venv/
+/frontend/node_modules/
+/Backend/.env
+/FastAPI/.env
+/frontend/.env
